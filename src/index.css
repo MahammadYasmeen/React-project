@@ -1,0 +1,89 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8fb;
+}
+
+.container {
+  max-width: 380px;
+  margin: auto;
+  padding: 20px;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 90vh;
+}
+
+h1, h2 {
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 16px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.primary {
+  background: #6c2cff;
+  color: white;
+}
+
+.light {
+  background: #e7ddff;
+}
+
+.disabled {
+  background: #ccc;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.profile img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.bio {
+  margin-top: 20px;
+  color: #555;
+}
+
+.radio-group {
+  margin-top: 10px;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.radio input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #6C2CFF; 
+  cursor: pointer;
+}
